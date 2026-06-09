@@ -1,0 +1,15 @@
+{
+  "name": "frontend-knowledge-assistant",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Frontend knowledge-base assistant with RAG, Agent, MCP, and SSE streaming.",
+  "type": "module",
+  "scripts": {
+    "dev:web": "npm --prefix apps/web run dev",
+    "dev:server": "npm --prefix apps/server run dev",
+    "start:server": "npm --prefix apps/server start",
+    "build:web": "npm --prefix apps/web run build",
+    "check:server": "node --check apps/server/src/server.js",
+    "install:all": "npm --prefix apps/web install && npm --prefix apps/server install"
+  }
+}
